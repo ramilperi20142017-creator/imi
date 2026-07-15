@@ -1,0 +1,36 @@
+/*h2{*/
+/*color: green;*/
+/*text-aling: right;*/
+/*}*/
+/*h3{*/
+/*    color: aquamarine;*/
+/*    text-aling: center;*/
+/*}*/
+/*h3 > i{*/
+/*    color: lime;*/
+/*}*/
+/*h3 > i > b{*/
+/*    color:khaki;*/
+/*}*/
+/*.title > .bold{*/
+/*    color: brown;*/
+/*}*/
+a{
+    color: blue;
+
+}
+.text{
+    /*text-decoration:underline red;*/
+    /*text-decoration:underline red double;*/
+    /*text-decoration:underline red dashed;*/
+    /*text-decoration:overline red dotted;*/
+    /*text-decoration:overline red double;*/
+    /*text-decoration:overline red dashed;*/
+    /*text-decoration:underline red dotted;*/
+    text-decoration:overline red wavy;
+    /*text-decoration:red line-through;*/
+
+}
+
+
+}
